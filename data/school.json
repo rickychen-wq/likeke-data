@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:53:32.629Z",
+  "updatedAt": "2026-12-17T18:04:32.807Z",
   "version": 1,
   "school": "國立中央大學附屬中壢高級中學",
   "exams": [
@@ -254,7 +254,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 225,
+      "clicks": 226,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -526,7 +526,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 549,
+      "clicks": 550,
       "kind": "exam",
       "grades": [
         3
@@ -663,7 +663,7 @@
       "category": "公告",
       "pinned": false,
       "clicks": 14,
-      "kind": "grade",
+      "kind": "info",
       "grades": [],
       "deadline": null,
       "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46083"
@@ -703,7 +703,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": true,
-      "clicks": 236,
+      "clicks": 237,
       "kind": "deadline",
       "grades": [],
       "deadline": "2026-12-31",
@@ -928,7 +928,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": false,
-      "clicks": 9136,
+      "clicks": 9137,
       "kind": "exam",
       "grades": [
         1,
