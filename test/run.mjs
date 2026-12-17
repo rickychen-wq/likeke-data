@@ -6,7 +6,7 @@ import { spawn } from 'node:child_process';
 import { readFileSync, rmSync } from 'node:fs';
 import { createServer } from 'node:http';
 
-import { datesOf, eventKindOf, gradesOf, kindOf, parseExamTitle } from '../lib/parse.mjs';
+import { datesOf, deadlineOf, eventKindOf, gradesOf, kindOf, noticeGradesOf, parseExamTitle } from '../lib/parse.mjs';
 
 const fx = (name) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
@@ -30,8 +30,37 @@ assert.equal(t2.name, '期末考');
 assert.deepEqual(t2.dates, []);
 assert.deepEqual(t2.grades, [1, 2]);
 
-assert.equal(kindOf('恭賀本校英辯隊於西塞羅英語辯論賽榮獲優勝！'), null);
+assert.equal(kindOf('恭賀本校英辯隊於西塞羅英語辯論賽榮獲優勝！'), 'honor');
 assert.equal(kindOf('本校116年度文教行政幹事甄選簡章(報名自即日起至115/12/21)'), null);
+assert.equal(kindOf('公告本校115學年度第7次教師甄選(第三次招考)正、備取名單'), null);
+assert.equal(kindOf('宣導行政中立相關規定', '人事室'), null);
+assert.equal(kindOf('115-1高二班際排球賽(成績公告)1205'), 'event');
+assert.equal(kindOf('115學年度第2學期通學租賃車登記公告'), 'deadline');
+assert.equal(kindOf('因應颱風來襲，10/22夜自習暫停乙次'), 'holiday');
+assert.equal(kindOf('中大壢中K書中心 管理辦法 與 預約系統 暨 家長同意書'), 'info');
+assert.deepEqual(noticeGradesOf('【116繁星推薦】中大壢中校內推薦辦法'), [3]);
+assert.deepEqual(noticeGradesOf('115-1高二班際排球賽(成績公告)1205'), [2]);
+assert.deepEqual(noticeGradesOf('中大壢中K書中心 管理辦法'), []);
+// 期限
+const dl = [
+  ['115學年度第2學期各類學雜費減免及就學費用補助申請【截止日期:115年12月31日(三)止】', '2026-12-02', '2026-12-31'],
+  ['「116年度桃園之光」表揚大會實施計畫1207更新(校內申請至116/1/6)', '2026-12-07', '2027-01-06'],
+  ['高一自主學習計畫家長尚未完成名單與家長線上簽核說明(統計至12/17)家長簽核到12/20為止', '2026-12-17', '2026-12-20'],
+  ['欲申請教育部助學金(學雜費減免)者，請於12/31前辦理。', '2026-11-25', '2026-12-31'],
+  ['115學年度高二轉班群申請請於115/12/15(二)12:30前送', '2026-12-04', '2026-12-15'],
+  ['115年11月份新書推薦，至11/22(日)截止', '2026-11-16', '2026-11-22'],
+  ['報名自11/1至11/30', '2026-10-25', '2026-11-30'],
+  ['寒假營隊請於1/5前報名', '2026-12-20', '2027-01-05'],
+  ['115-1高一二三第2次期中考成績學生確認通知,請於12/11上午10時前完成。', '2026-12-10', '2026-12-11'],
+  ['【115.12.28-29高三期末考】本校115學年度第1學期高三期末考考試範圍暨考程表', '2026-12-09', null],
+  ['原定10/23(五)校園流感疫苗接種活動因颱風停課，改至11/13(五)', '2026-10-22', null],
+  ['115/12/12大考中心英語聽力測驗第二次考試相關試務', '2026-12-12', null],
+  ['【重要公告】115年12月10日(四)職業趨勢講座。場地變更至行政大樓', '2026-12-08', null],
+  ['轉知2027年1至3月 TOEIC公開測驗專屬報名資訊', '2026-12-16', null],
+  ['本校將於12/5(六)舉辦校慶', '2026-11-20', null],
+  ['12/1前往中央大學參訪', '2026-11-20', null],
+];
+for (const [title, posted, want] of dl) assert.equal(deadlineOf(title, posted), want, title);
 assert.equal(kindOf('115-1高一二三第2次期中考成績優良名單'), 'grade');
 assert.equal(kindOf('115學年度第2學期各類學雜費減免及就學費用補助申請【截止日期:115年12月31日(三)止】'), 'deadline');
 assert.equal(kindOf('[輔導課停課通知]因應期中考及英聽測驗考場佈置，輔導課停課日期如附件'), 'holiday');
@@ -106,8 +135,19 @@ assert.equal(mid.attachments.length, 3);
 assert.ok(mid.notes.some((n) => n.includes('修正')));
 assert.ok(!data.exams.some((e) => e.id === '42901'), '課務調整不是考程');
 // 公告
-assert.ok(!data.notices.some((n) => /恭賀|幹事/.test(n.title)), '恭賀、徵人要濾掉');
-assert.ok(data.notices.some((n) => n.kind === 'deadline'));
+const byId = (id) => data.notices.find((n) => n.id === id);
+assert.ok(!data.notices.some((n) => /幹事|教師甄選|評審委員|行政中立/.test(n.title)), '徵人、老師、別校的事要濾掉');
+assert.equal(byId('46139').kind, 'honor', '恭賀留著，算榮譽榜');
+assert.equal(byId('46134').clicks, 801);
+assert.equal(byId('46067').deadline, '2026-12-31');
+assert.equal(byId('46071').deadline, '2027-01-06');
+assert.equal(byId('46164').deadline, '2026-12-20');
+assert.deepEqual([byId('46087').kind, byId('46087').grades], ['event', [2]]);
+assert.deepEqual(byId('45600').grades, [3]);
+assert.ok(byId('44850'), '學校置頂的舊公告留著');
+assert.ok(!byId('45100'), '超過 60 天的一般公告不要');
+assert.equal(data.notices[0].date, '2026-12-17', '新的排前面');
+assert.equal(data.notices.length, 15);
 // 行事曆
 assert.ok(!data.events.some((e) => /會議/.test(e.title)), '老師的會議要濾掉');
 assert.ok(!data.events.some((e) => e.title.includes('開學')), '過去的活動要濾掉');

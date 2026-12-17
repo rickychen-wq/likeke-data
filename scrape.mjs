@@ -9,9 +9,11 @@ import { dirname } from 'node:path';
 import {
   attachmentsOf,
   contentOf,
+  deadlineOf,
   eventKindOf,
   gradesOf,
   kindOf,
+  noticeGradesOf,
   parseExamTitle,
   parseIcs,
   postedAtOf,
@@ -27,6 +29,10 @@ const OUT = new URL(process.env.LIKEKE_OUT ?? './data/school.json', import.meta.
 const UA = 'Mozilla/5.0 (compatible; likeke-bot/1.0; +https://github.com/rickychen-wq/likeke-data)';
 
 const DRY = process.argv.includes('--dry');
+
+// 台灣時間的今天；測試時可以用 LIKEKE_TODAY 固定日期
+const TODAY = process.env.LIKEKE_TODAY ?? new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
+const addDays = (d, n) => new Date(Date.parse(`${d}T00:00:00Z`) + n * 86400000).toISOString().slice(0, 10);
 
 async function get(url, init = {}) {
   const ctrl = new AbortController();
@@ -66,6 +72,7 @@ async function news(keyword = '', rows = 40) {
     unit: String(x.name ?? x.unit_name ?? ''),
     category: String(x.attr_name ?? ''),
     pinned: Number(x.top) === 1,
+    clicks: Number(x.clicks) || 0,
   }));
 }
 
@@ -106,22 +113,43 @@ async function exams() {
 }
 
 // ───────── 公告 ─────────
+// 最近 60 天的公告（學校置頂的放寬到 200 天），去掉跟學生無關的；點閱數留著給 App 判斷熱門
 async function notices() {
-  const list = await news('', 40);
+  const list = await news('', 200);
+  const since = addDays(TODAY, -60);
+  const sincePinned = addDays(TODAY, -200);
   return list
-    .map((n) => ({ ...n, kind: kindOf(n.title), grades: gradesOf(n.title), url: NEWS_PAGE(n.id) }))
+    .filter((n) => n.date >= since || (n.pinned && n.date >= sincePinned))
+    .map((n) => ({
+      ...n,
+      kind: kindOf(n.title, n.unit),
+      grades: noticeGradesOf(n.title),
+      deadline: deadlineOf(n.title, n.date),
+      url: NEWS_PAGE(n.id),
+    }))
     .filter((n) => n.kind !== null)
-    .slice(0, 30);
+    .sort((a, b) => b.date.localeCompare(a.date) || Number(b.id) - Number(a.id))
+    .map(({ id, date, title, unit, category, pinned, clicks, kind, grades, deadline, url }) => ({
+      id,
+      date,
+      title,
+      unit,
+      category,
+      pinned,
+      clicks,
+      kind,
+      grades,
+      deadline,
+      url,
+    }));
 }
 
 // ───────── 行事曆 ─────────
 async function events() {
   const ics = await get(ICS);
-  // 台灣時間的今天；測試時可以用 LIKEKE_TODAY 固定日期
-  const today = process.env.LIKEKE_TODAY ?? new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
-  const until = new Date(new Date(`${today}T00:00:00Z`).getTime() + 120 * 86400000).toISOString().slice(0, 10);
+  const until = addDays(TODAY, 120);
   return parseIcs(ics)
-    .filter((e) => e.end >= today && e.start <= until)
+    .filter((e) => e.end >= TODAY && e.start <= until)
     .map((e) => ({ ...e, kind: eventKindOf(e.title), grades: gradesOf(e.title) }))
     .filter((e) => e.kind !== null)
     .sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title))
