@@ -1,0 +1,771 @@
+{
+  "updatedAt": "2026-12-17T16:38:28.734Z",
+  "version": 1,
+  "school": "國立中央大學附屬中壢高級中學",
+  "exams": [
+    {
+      "id": "46106",
+      "title": "【115.12.28-29高三期末考】本校115學年度第1學期高三期末考考試範圍暨考程表",
+      "name": "期末考",
+      "grades": [
+        3
+      ],
+      "dates": [
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "semester": {
+        "schoolYear": 115,
+        "term": 1
+      },
+      "postedAt": "2026-12-09 08:50:10",
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46106",
+      "scheduleUrl": "https://www.clhs.tyc.edu.tw/ischool/news/attached/46106/115-1%E9%AB%98%E4%B8%89%E6%9C%9F%E6%9C%AB%E8%80%83%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A81210%E6%9B%B4%E6%96%B0.pdf",
+      "rangeUrl": "https://docs.google.com/spreadsheets/d/14MaGbx7wXbjEqhO87a9U1jAViD7knnIIA9m7z-VOzT0/edit?gid=799065227#gid=799065227",
+      "attachments": [
+        {
+          "name": "高三選修地科考試名單.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/46106/%E9%AB%98%E4%B8%89%E9%81%B8%E4%BF%AE%E5%9C%B0%E7%A7%91%E8%80%83%E8%A9%A6%E5%90%8D%E5%96%AE.pdf"
+        },
+        {
+          "name": "115-1高三期末考考試日程表1210更新.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/46106/115-1%E9%AB%98%E4%B8%89%E6%9C%9F%E6%9C%AB%E8%80%83%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A81210%E6%9B%B4%E6%96%B0.pdf"
+        }
+      ],
+      "notes": [
+        "※12/12高三選修物理範圍修正-50% (電子發現、X-ray 、黑體輻射、光電效應、物質波、原子光譜與原子模型、原子核)；50%學測範圍 備註：題型：學測題型(單選、多選混排)"
+      ]
+    },
+    {
+      "id": "45872",
+      "title": "【115.12.1-3高一二三第二次期中考】本校115學年度第1學期高一二三第二次期中考考試範圍暨考程表",
+      "name": "第二次期中考",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "semester": {
+        "schoolYear": 115,
+        "term": 1
+      },
+      "postedAt": "2026-11-24 13:00:39",
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45872",
+      "scheduleUrl": "https://www.clhs.tyc.edu.tw/ischool/news/attached/45872/115.12.1-3%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A8.pdf",
+      "rangeUrl": "https://docs.google.com/spreadsheets/d/14MaGbx7wXbjEqhO87a9U1jAViD7knnIIA9m7z-VOzT0/edit?usp=sharing",
+      "attachments": [
+        {
+          "name": "115.12.1-3第二次期中考考試日程表.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/45872/115.12.1-3%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A8.pdf"
+        },
+        {
+          "name": "高二數學B考試名單.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/45872/%E9%AB%98%E4%BA%8C%E6%95%B8%E5%AD%B8B%E8%80%83%E8%A9%A6%E5%90%8D%E5%96%AE.pdf"
+        },
+        {
+          "name": "高三選修地科考試名單.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/45872/%E9%AB%98%E4%B8%89%E9%81%B8%E4%BF%AE%E5%9C%B0%E7%A7%91%E8%80%83%E8%A9%A6%E5%90%8D%E5%96%AE.pdf"
+        }
+      ],
+      "notes": [
+        "※11/25高三選修化學修正命題範圍-選修化學四第一章全※",
+        "※11/25高二選修化學修正命題範圍-2-4到3-4的P153上半部※"
+      ]
+    },
+    {
+      "id": "45423",
+      "title": "【115.10.13-14高一二三第一次期中考】本校115學年度第1學期高一二三第一次期中考考試範圍暨考程表",
+      "name": "第一次期中考",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "dates": [
+        "2026-10-13",
+        "2026-10-14"
+      ],
+      "semester": {
+        "schoolYear": 115,
+        "term": 1
+      },
+      "postedAt": "2026-10-12 09:30:08",
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45423",
+      "scheduleUrl": "https://www.clhs.tyc.edu.tw/ischool/news/attached/45423/115-1%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E9%AB%98%E4%B8%80%E4%BA%8C%E4%B8%89%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A8-0923.pdf",
+      "rangeUrl": "https://docs.google.com/spreadsheets/d/14MaGbx7wXbjEqhO87a9U1jAViD7knnIIA9m7z-VOzT0/edit",
+      "attachments": [
+        {
+          "name": "高二數學B考試名單.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/45423/%E9%AB%98%E4%BA%8C%E6%95%B8%E5%AD%B8B%E8%80%83%E8%A9%A6%E5%90%8D%E5%96%AE.pdf"
+        },
+        {
+          "name": "高三選修地科考試名單.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/45423/%E9%AB%98%E4%B8%89%E9%81%B8%E4%BF%AE%E5%9C%B0%E7%A7%91%E8%80%83%E8%A9%A6%E5%90%8D%E5%96%AE.pdf"
+        },
+        {
+          "name": "115-1第一次期中考高一二三考試日程表-0923.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/45423/115-1%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E9%AB%98%E4%B8%80%E4%BA%8C%E4%B8%89%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A8-0923.pdf"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "44371",
+      "title": "【115.6.26、6.29-30高一二期末考】本校114學年度第2學期高一二期末考考試範圍暨考程表",
+      "name": "期末考",
+      "grades": [
+        1,
+        2
+      ],
+      "dates": [
+        "2026-06-26",
+        "2026-06-29",
+        "2026-06-30"
+      ],
+      "semester": {
+        "schoolYear": 114,
+        "term": 2
+      },
+      "postedAt": "2026-06-15 13:39:06",
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=44371",
+      "scheduleUrl": "https://www.clhs.tyc.edu.tw/ischool/news/attached/44371/114-2%E9%AB%98%E4%B8%80%E4%BA%8C%E6%9C%9F%E6%9C%AB%E8%80%83%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A8(0525).pdf",
+      "rangeUrl": "https://docs.google.com/spreadsheets/d/14MaGbx7wXbjEqhO87a9U1jAViD7knnIIA9m7z-VOzT0/edit",
+      "attachments": [
+        {
+          "name": "114-2高一二期末考考試日程表(0525).pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/44371/114-2%E9%AB%98%E4%B8%80%E4%BA%8C%E6%9C%9F%E6%9C%AB%E8%80%83%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A8(0525).pdf"
+        },
+        {
+          "name": "高二數B名單.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/44371/%E9%AB%98%E4%BA%8C%E6%95%B8B%E5%90%8D%E5%96%AE.pdf"
+        }
+      ],
+      "notes": [
+        "※6/1高二公民與社會更正命題範圍：南一版第三冊L4~L6"
+      ]
+    },
+    {
+      "id": "43816",
+      "title": "【115.4.29高三期末考】本校114學年度第2學期高三期末考考試範圍暨考程表",
+      "name": "期末考",
+      "grades": [
+        3
+      ],
+      "dates": [
+        "2026-04-29"
+      ],
+      "semester": {
+        "schoolYear": 114,
+        "term": 2
+      },
+      "postedAt": "2026-04-24 15:50:09",
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=43816",
+      "scheduleUrl": "https://www.clhs.tyc.edu.tw/ischool/news/attached/43816/114-2%E9%AB%98%E4%B8%89%E6%9C%9F%E6%9C%AB%E8%80%83%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A8.pdf",
+      "rangeUrl": "https://docs.google.com/spreadsheets/d/14MaGbx7wXbjEqhO87a9U1jAViD7knnIIA9m7z-VOzT0/edit",
+      "attachments": [
+        {
+          "name": "114-2高三期末考考試日程表.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/43816/114-2%E9%AB%98%E4%B8%89%E6%9C%9F%E6%9C%AB%E8%80%83%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A8.pdf"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "43944",
+      "title": "【115.5.12-14高一二第二次期中考】本校114學年度第2學期高一二第二次期中考考試範圍暨考程表",
+      "name": "第二次期中考",
+      "grades": [
+        1,
+        2
+      ],
+      "dates": [
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-14"
+      ],
+      "semester": {
+        "schoolYear": 114,
+        "term": 2
+      },
+      "postedAt": "2026-04-24 15:33:40",
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=43944",
+      "scheduleUrl": "https://www.clhs.tyc.edu.tw/ischool/news/attached/43944/114-2%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E9%AB%98%E4%B8%80%E4%BA%8C%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A80416.pdf",
+      "rangeUrl": "https://docs.google.com/spreadsheets/d/14MaGbx7wXbjEqhO87a9U1jAViD7knnIIA9m7z-VOzT0/edit",
+      "attachments": [
+        {
+          "name": "114-2第二次期中考高一二考試日程表0416.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/43944/114-2%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E9%AB%98%E4%B8%80%E4%BA%8C%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A80416.pdf"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "notices": [
+    {
+      "id": "46164",
+      "date": "2026-12-17",
+      "title": "高一自主學習計畫家長尚未完成名單與家長線上簽核說明(統計至12/17)家長簽核到12/20為止",
+      "unit": "讀者服務組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "deadline",
+      "grades": [
+        1
+      ],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46164"
+    },
+    {
+      "id": "46141",
+      "date": "2026-12-14",
+      "title": "學生「通過115年度本土語言能力認證奬勵」",
+      "unit": "教學組",
+      "category": "獎助學金",
+      "pinned": true,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46141"
+    },
+    {
+      "id": "46134",
+      "date": "2026-12-11",
+      "title": "115-1高一二三第2次期中考成績優良名單",
+      "unit": "註冊組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "grade",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46134"
+    },
+    {
+      "id": "46119",
+      "date": "2026-12-10",
+      "title": "2027德國紹爾兄妹文理學校參訪團甄選報名開始囉",
+      "unit": "讀者服務組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "deadline",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46119"
+    },
+    {
+      "id": "46106",
+      "date": "2026-12-09",
+      "title": "【115.12.28-29高三期末考】本校115學年度第1學期高三期末考考試範圍暨考程表",
+      "unit": "實驗研究組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "exam",
+      "grades": [
+        3
+      ],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46106"
+    },
+    {
+      "id": "46071",
+      "date": "2026-12-07",
+      "title": "「116年度桃園之光」表揚大會實施計畫1207更新(校內申請至116/1/6)",
+      "unit": "特教組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "deadline",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46071"
+    },
+    {
+      "id": "46067",
+      "date": "2026-12-02",
+      "title": "115學年度第2學期各類學雜費減免及就學費用補助申請【截止日期:115年12月31日(三)止】",
+      "unit": "註冊組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "deadline",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46067"
+    },
+    {
+      "id": "45976",
+      "date": "2026-11-23",
+      "title": "115學年第2學期教科書版本",
+      "unit": "設備組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45976"
+    },
+    {
+      "id": "45934",
+      "date": "2026-11-18",
+      "title": "中大壢中K書中心 管理辦法 與 預約系統 暨 家長同意書",
+      "unit": "教學組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45934"
+    },
+    {
+      "id": "45913",
+      "date": "2026-11-16",
+      "title": "[輔導課停課通知]因應期中考及英聽測驗考場佈置，輔導課停課日期如附件",
+      "unit": "教學組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "holiday",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45913"
+    },
+    {
+      "id": "45911",
+      "date": "2026-11-16",
+      "title": "116學年度離島地區及原住民高級中等學校應屆畢業生升學國（市）立師範及教育大學聯合保送甄試",
+      "unit": "實驗研究組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45911"
+    },
+    {
+      "id": "45698",
+      "date": "2026-10-20",
+      "title": "115-1各大學校系舉辦之校園開放日Open House Day，歡迎同學們踴躍參加。(持續更新中)",
+      "unit": "輔導資料組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45698"
+    },
+    {
+      "id": "45656",
+      "date": "2026-10-15",
+      "title": "Microsoft × NCU AI創新應用主題挑戰賽(AI for Better Campus & Life｜用AI，讓學習、校園與生活更好)",
+      "unit": "資訊媒體組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45656"
+    },
+    {
+      "id": "45600",
+      "date": "2026-10-08",
+      "title": "【116繁星推薦】中大壢中校內推薦辦法",
+      "unit": "輔導資料組",
+      "category": "升學資訊",
+      "pinned": true,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45600"
+    },
+    {
+      "id": "45299",
+      "date": "2026-09-03",
+      "title": "116學年度高中英語聽力測驗考生專區，請參加同學自行確認報名資料是否正確。",
+      "unit": "實驗研究組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "deadline",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45299"
+    },
+    {
+      "id": "44850",
+      "date": "2026-07-03",
+      "title": "師生不得使用未經授權第三方工具存取校務系統",
+      "unit": "資訊媒體組",
+      "category": "公告",
+      "pinned": true,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=44850"
+    },
+    {
+      "id": "46165",
+      "date": "2026-12-17",
+      "title": "115學年度第2學期通學租賃車登記公告",
+      "unit": "生輔組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46165"
+    },
+    {
+      "id": "46087",
+      "date": "2026-12-16",
+      "title": "115-1高二班際排球賽(成績公告)1205",
+      "unit": "體育組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "grade",
+      "grades": [
+        2
+      ],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46087"
+    },
+    {
+      "id": "46156",
+      "date": "2026-12-16",
+      "title": "轉知「莓好食農聖誕趴」活動",
+      "unit": "設備組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46156"
+    },
+    {
+      "id": "46148",
+      "date": "2026-12-16",
+      "title": "財團法人台灣世界展望會「2027 Global 6K For Water 公益路跑」活動資訊",
+      "unit": "體育組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46148"
+    },
+    {
+      "id": "46147",
+      "date": "2026-12-15",
+      "title": "公告本校115學年度第7次教師甄選(第三次招考)正、備取名單",
+      "unit": "人事室",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46147"
+    },
+    {
+      "id": "46146",
+      "date": "2026-12-15",
+      "title": "青澀芷蘭115學年度第二學期「公立高中清寒學生教育補助計畫」",
+      "unit": "訓育組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46146"
+    },
+    {
+      "id": "46144",
+      "date": "2026-12-15",
+      "title": "116學年度開南大學重點運動項目績優學生考試入學招生資訊",
+      "unit": "體育組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46144"
+    },
+    {
+      "id": "46140",
+      "date": "2026-12-14",
+      "title": "轉知林口長庚紀念醫院2027年寒假高中職以上志願服務體驗活動",
+      "unit": "活動組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46140"
+    },
+    {
+      "id": "46103",
+      "date": "2026-12-12",
+      "title": "115/12/12大考中心英語聽力測驗第二次考試相關試務",
+      "unit": "實驗研究組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46103"
+    },
+    {
+      "id": "46130",
+      "date": "2026-12-11",
+      "title": "115學年度高一自主學習特殊場地申請結果公告",
+      "unit": "讀者服務組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "deadline",
+      "grades": [
+        1
+      ],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46130"
+    },
+    {
+      "id": "46123",
+      "date": "2026-12-10",
+      "title": "公告本校115學年度第7次教師甄選(第二次招考)正、備取名單及辦理第三次招考科別",
+      "unit": "人事室",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46123"
+    },
+    {
+      "id": "46122",
+      "date": "2026-12-10",
+      "title": "116 年桃園市中壢區模範母親、父親代表推薦作業實施",
+      "unit": "訓育組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46122"
+    },
+    {
+      "id": "46120",
+      "date": "2026-12-10",
+      "title": "臺東縣政府函請本市推薦「第67屆公私立國民中小學科學展覽會」評審委員名單",
+      "unit": "設備組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "info",
+      "grades": [],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46120"
+    },
+    {
+      "id": "46118",
+      "date": "2026-12-10",
+      "title": "115-1高一二三第2次期中考成績學生確認通知,請於12/11上午10時前完成。",
+      "unit": "註冊組",
+      "category": "公告",
+      "pinned": false,
+      "kind": "grade",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46118"
+    }
+  ],
+  "events": [
+    {
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "title": "歲末晚會",
+      "kind": "event",
+      "grades": []
+    },
+    {
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "title": "高一二班級活動",
+      "kind": "event",
+      "grades": [
+        1,
+        2
+      ]
+    },
+    {
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "title": "高三綜合活動",
+      "kind": "event",
+      "grades": [
+        3
+      ]
+    },
+    {
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "title": "期末社長大會(一會)",
+      "kind": "event",
+      "grades": []
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "title": "行憲紀念日",
+      "kind": "holiday",
+      "grades": []
+    },
+    {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "title": "高三期末考",
+      "kind": "exam",
+      "grades": [
+        3
+      ]
+    },
+    {
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "title": "高一二第5節集會(綜合活動)；第6節班級活動",
+      "kind": "event",
+      "grades": [
+        1,
+        2
+      ]
+    },
+    {
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "title": "高三社團活動",
+      "kind": "event",
+      "grades": [
+        3
+      ]
+    },
+    {
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "title": "體適能截止日",
+      "kind": "deadline",
+      "grades": []
+    },
+    {
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "title": "校慶補假",
+      "kind": "holiday",
+      "grades": []
+    },
+    {
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "title": "元旦",
+      "kind": "holiday",
+      "grades": []
+    },
+    {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "title": "高三學生確認期末考成績截止",
+      "kind": "deadline",
+      "grades": [
+        3
+      ]
+    },
+    {
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "title": "社團活動",
+      "kind": "event",
+      "grades": []
+    },
+    {
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "title": "音樂班術科期末考",
+      "kind": "exam",
+      "grades": []
+    },
+    {
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "title": "高二班內自主學習成果發表會",
+      "kind": "event",
+      "grades": [
+        2
+      ]
+    },
+    {
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "title": "班級活動",
+      "kind": "event",
+      "grades": []
+    },
+    {
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "title": "高三學生確認第五學期補考前成績",
+      "kind": "exam",
+      "grades": [
+        3
+      ]
+    },
+    {
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "title": "高二班內自主學習成果發表會",
+      "kind": "event",
+      "grades": [
+        2
+      ]
+    },
+    {
+      "start": "2027-01-18",
+      "end": "2027-01-20",
+      "title": "高一二期末考",
+      "kind": "exam",
+      "grades": [
+        1,
+        2
+      ]
+    },
+    {
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "title": "結業式",
+      "kind": "event",
+      "grades": []
+    },
+    {
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "title": "學測考場佈置",
+      "kind": "exam",
+      "grades": []
+    },
+    {
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "title": "學測",
+      "kind": "event",
+      "grades": []
+    },
+    {
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "title": "學測考場服務",
+      "kind": "exam",
+      "grades": []
+    },
+    {
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "title": "高一二學生確認期末考及學期成績截止",
+      "kind": "deadline",
+      "grades": [
+        1,
+        2
+      ]
+    },
+    {
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "title": "學期補考",
+      "kind": "exam",
+      "grades": []
+    },
+    {
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "title": "開學日",
+      "kind": "holiday",
+      "grades": []
+    }
+  ],
+  "status": {
+    "exams": "ok",
+    "notices": "ok",
+    "events": "ok"
+  }
+}
