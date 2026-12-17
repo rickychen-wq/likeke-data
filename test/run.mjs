@@ -38,6 +38,7 @@ assert.equal(kindOf('115-1高二班際排球賽(成績公告)1205'), 'event');
 assert.equal(kindOf('115學年度第2學期通學租賃車登記公告'), 'deadline');
 assert.equal(kindOf('因應颱風來襲，10/22夜自習暫停乙次'), 'holiday');
 assert.equal(kindOf('中大壢中K書中心 管理辦法 與 預約系統 暨 家長同意書'), 'info');
+assert.equal(kindOf('轉知「外語能力測驗（FLPT）」116年度海報、宣傳單及成績參照表，請參閱附件。'), 'info');
 assert.deepEqual(noticeGradesOf('【116繁星推薦】中大壢中校內推薦辦法'), [3]);
 assert.deepEqual(noticeGradesOf('115-1高二班際排球賽(成績公告)1205'), [2]);
 assert.deepEqual(noticeGradesOf('中大壢中K書中心 管理辦法'), []);
