@@ -1,0 +1,12 @@
+{
+  "name": "likeke-data",
+  "private": true,
+  "type": "module",
+  "description": "壢刻的學校公開資料 bot：校網公告、考程公告、學校行事曆 → data/school.json",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "scrape": "node scrape.mjs",
+    "dry": "node scrape.mjs --dry",
+    "test": "node test/run.mjs"
+  }
+}
