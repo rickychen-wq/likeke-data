@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:59:01.514Z",
+  "updatedAt": "2026-12-19T19:06:51.153Z",
   "version": 1,
   "school": "國立中央大學附屬中壢高級中學",
   "exams": [
@@ -281,7 +281,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 756,
+      "clicks": 764,
       "kind": "exam",
       "grades": [
         3
@@ -296,7 +296,7 @@
       "unit": "生輔組",
       "category": "公告",
       "pinned": true,
-      "clicks": 438,
+      "clicks": 444,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -337,7 +337,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 288,
+      "clicks": 293,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -404,7 +404,7 @@
       "unit": "教學組",
       "category": "獎助學金",
       "pinned": true,
-      "clicks": 241,
+      "clicks": 242,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -456,7 +456,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": true,
-      "clicks": 886,
+      "clicks": 891,
       "kind": "grade",
       "grades": [
         1,
@@ -473,7 +473,7 @@
       "unit": "教學組",
       "category": "校外競賽",
       "pinned": true,
-      "clicks": 300,
+      "clicks": 301,
       "kind": "honor",
       "grades": [],
       "deadline": null,
@@ -540,7 +540,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": false,
-      "clicks": 767,
+      "clicks": 769,
       "kind": "grade",
       "grades": [
         1,
@@ -702,7 +702,7 @@
       "unit": "特教組",
       "category": "公告",
       "pinned": true,
-      "clicks": 277,
+      "clicks": 278,
       "kind": "deadline",
       "grades": [],
       "deadline": "2027-01-06",
@@ -771,7 +771,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": true,
-      "clicks": 245,
+      "clicks": 246,
       "kind": "deadline",
       "grades": [],
       "deadline": "2026-12-31",
@@ -996,7 +996,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": false,
-      "clicks": 9164,
+      "clicks": 9165,
       "kind": "exam",
       "grades": [
         1,
@@ -1435,7 +1435,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 142,
+      "clicks": 143,
       "kind": "info",
       "grades": [
         3
@@ -1671,7 +1671,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": false,
-      "clicks": 370,
+      "clicks": 371,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -1987,7 +1987,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 661,
+      "clicks": 662,
       "kind": "event",
       "grades": [
         1,
@@ -2202,7 +2202,7 @@
       "unit": "教學組",
       "category": "校內競賽",
       "pinned": false,
-      "clicks": 561,
+      "clicks": 562,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -2282,7 +2282,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": false,
-      "clicks": 2024,
+      "clicks": 2026,
       "kind": "grade",
       "grades": [
         1,
@@ -2312,7 +2312,7 @@
       "unit": "教學組",
       "category": "公告",
       "pinned": false,
-      "clicks": 498,
+      "clicks": 499,
       "kind": "holiday",
       "grades": [],
       "deadline": null,
@@ -2366,7 +2366,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": false,
-      "clicks": 1184,
+      "clicks": 1185,
       "kind": "grade",
       "grades": [
         1,
@@ -2388,32 +2388,6 @@
       "grades": [],
       "deadline": null,
       "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45710"
-    },
-    {
-      "id": "45701",
-      "date": "2026-10-20",
-      "title": "本校桃園市115學年度學生美術比賽榮獲優秀成績",
-      "unit": "教學組",
-      "category": "校外競賽",
-      "pinned": false,
-      "clicks": 416,
-      "kind": "honor",
-      "grades": [],
-      "deadline": null,
-      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45701"
-    },
-    {
-      "id": "45700",
-      "date": "2026-10-20",
-      "title": "115-1各寒假營隊活動資訊轉知(持續更新中)",
-      "unit": "輔導資料組",
-      "category": "公告",
-      "pinned": false,
-      "clicks": 207,
-      "kind": "event",
-      "grades": [],
-      "deadline": null,
-      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45700"
     },
     {
       "id": "45698",
@@ -2448,7 +2422,7 @@
       "unit": "輔導資料組",
       "category": "升學資訊",
       "pinned": true,
-      "clicks": 1347,
+      "clicks": 1348,
       "kind": "info",
       "grades": [
         3
