@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:45:41.356Z",
+  "updatedAt": "2026-12-19T00:29:48.125Z",
   "version": 1,
   "school": "國立中央大學附屬中壢高級中學",
   "exams": [
@@ -214,7 +214,7 @@
       "unit": "輔導資料組",
       "category": "研習營隊",
       "pinned": false,
-      "clicks": 14,
+      "clicks": 15,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -281,7 +281,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 689,
+      "clicks": 691,
       "kind": "exam",
       "grades": [
         3
@@ -296,7 +296,7 @@
       "unit": "生輔組",
       "category": "公告",
       "pinned": true,
-      "clicks": 393,
+      "clicks": 396,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -309,7 +309,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": true,
-      "clicks": 400,
+      "clicks": 401,
       "kind": "deadline",
       "grades": [
         1
@@ -527,7 +527,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": true,
-      "clicks": 263,
+      "clicks": 264,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -540,7 +540,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": false,
-      "clicks": 759,
+      "clicks": 760,
       "kind": "grade",
       "grades": [
         1,
@@ -622,7 +622,7 @@
       "unit": "輔導資料組",
       "category": "公告",
       "pinned": false,
-      "clicks": 263,
+      "clicks": 264,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -996,7 +996,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": false,
-      "clicks": 9154,
+      "clicks": 9155,
       "kind": "exam",
       "grades": [
         1,
@@ -1132,7 +1132,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": false,
-      "clicks": 376,
+      "clicks": 377,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
