@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:21:47.918Z",
+  "updatedAt": "2026-12-20T21:36:08.663Z",
   "version": 1,
   "school": "國立中央大學附屬中壢高級中學",
   "exams": [
@@ -281,7 +281,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 844,
+      "clicks": 845,
       "kind": "exam",
       "grades": [
         3
@@ -296,7 +296,7 @@
       "unit": "生輔組",
       "category": "公告",
       "pinned": true,
-      "clicks": 508,
+      "clicks": 509,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -456,7 +456,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": true,
-      "clicks": 927,
+      "clicks": 928,
       "kind": "grade",
       "grades": [
         1,
@@ -996,7 +996,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": false,
-      "clicks": 9172,
+      "clicks": 9173,
       "kind": "exam",
       "grades": [
         1,
