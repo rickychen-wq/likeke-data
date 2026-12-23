@@ -8,7 +8,7 @@
 |---|---|---|
 | 校網公告（`news_query_json.php`） | 最近 60 天的公告（學校置頂的放寬到 200 天）：點閱數、種類、年級、標題裡的期限。徵人、老師研習、別校的事會濾掉 | `notices` |
 | 校網公告，關鍵字「考程」 | 最近 6 次段考：日期、年級、考程表 PDF、考試範圍連結、更正事項 | `exams` |
-| 學校 Google 行事曆（公開 ICS） | 之後 120 天：考試、放假、截止日、活動（濾掉老師的會議） | `events` |
+| 學校 Google 行事曆（公開 ICS） | 前 10 天到之後 120 天：考試、放假、截止日、活動（濾掉老師的會議） | `events` |
 
 結果寫在 `data/school.json`，內容沒變就不改檔案。App 從這裡讀：
 
@@ -18,7 +18,11 @@ https://raw.githubusercontent.com/rickychen-wq/likeke-data/main/data/school.json
 
 ## 自動執行
 
-GitHub Actions 每 3 小時跑一次（`.github/workflows/scrape.yml`），也可以在 Actions 頁面手動按「Run workflow」。不用開電腦、不用錢。
+GitHub Actions 白天每小時跑一次（`.github/workflows/scrape.yml`），也可以在 Actions 頁面手動按「Run workflow」。不用開電腦、不用錢。
+
+- GitHub 的排程**不保證準時**，忙的時候會晚幾個小時才跑，所以實際間隔會比一小時長。
+- 內容有變才會多一個 commit；只有點閱數變的話，三小時存一次。
+- 某個來源抓不到、或突然變成 0 筆（學校網站改版），會沿用上次的資料；三個都抓不到時這次執行會變紅色，GitHub 會寄信。
 
 ## 自己電腦跑
 

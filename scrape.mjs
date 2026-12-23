@@ -10,8 +10,8 @@ import {
   attachmentsOf,
   contentOf,
   deadlineOf,
+  eventGradesOf,
   eventKindOf,
-  gradesOf,
   kindOf,
   noticeGradesOf,
   parseExamTitle,
@@ -29,12 +29,26 @@ const OUT = new URL(process.env.LIKEKE_OUT ?? './data/school.json', import.meta.
 const UA = 'Mozilla/5.0 (compatible; likeke-bot/1.0; +https://github.com/rickychen-wq/likeke-data)';
 
 const DRY = process.argv.includes('--dry');
+const RETRY_MS = Number(process.env.LIKEKE_RETRY_MS ?? 4000);
+// 只有點閱數變的話，隔這麼久才存一次（不然每小時都會多一個 commit）
+const CLICKS_MS = 3 * 3600000;
 
 // 台灣時間的今天；測試時可以用 LIKEKE_TODAY 固定日期
 const TODAY = process.env.LIKEKE_TODAY ?? new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
 const addDays = (d, n) => new Date(Date.parse(`${d}T00:00:00Z`) + n * 86400000).toISOString().slice(0, 10);
 
+/** 學校網站偶爾會慢或斷一下：失敗隔幾秒再試一次 */
 async function get(url, init = {}) {
+  try {
+    return await getOnce(url, init);
+  } catch (e) {
+    console.warn('再試一次：', e.message);
+    await new Promise((r) => setTimeout(r, RETRY_MS));
+    return getOnce(url, init);
+  }
+}
+
+async function getOnce(url, init) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 25000);
   try {
@@ -77,12 +91,18 @@ async function news(keyword = '', rows = 40) {
 }
 
 // ───────── 考程 ─────────
-async function exams() {
+async function exams(prev) {
   const list = (await news('考程', 12)).filter((n) => /考程/.test(n.title) && /期中考|期末考/.test(n.title));
   const out = [];
   for (const n of list.slice(0, 6)) {
     const postedYear = Number(n.date.slice(0, 4));
     const info = parseExamTitle(n.title, postedYear);
+    // 已經考完、標題也沒改的，內文不會再變，用上次抓的就好
+    const old = prev?.find((x) => x.id === n.id && x.title === n.title);
+    if (old?.scheduleUrl && info.dates.length && info.dates[info.dates.length - 1] < TODAY) {
+      out.push(old);
+      continue;
+    }
     let html = '';
     try {
       html = await get(NEWS_PAGE(n.id));
@@ -145,12 +165,14 @@ async function notices() {
 }
 
 // ───────── 行事曆 ─────────
+// 往後 120 天；往前也留 10 天，App 的課表要知道「這週已經過去的那天是不是放假」
 async function events() {
   const ics = await get(ICS);
+  const since = addDays(TODAY, -10);
   const until = addDays(TODAY, 120);
   return parseIcs(ics)
-    .filter((e) => e.end >= TODAY && e.start <= until)
-    .map((e) => ({ ...e, kind: eventKindOf(e.title), grades: gradesOf(e.title) }))
+    .filter((e) => e.end >= since && e.start <= until)
+    .map((e) => ({ ...e, kind: eventKindOf(e.title), grades: eventGradesOf(e.title) }))
     .filter((e) => e.kind !== null)
     .sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title))
     .map(({ start, end, title, kind, grades }) => ({ start, end, title, kind, grades }));
@@ -168,7 +190,9 @@ async function main() {
   const status = {};
   const take = async (name, fn) => {
     try {
-      const v = await fn();
+      const v = await fn(prev?.[name]);
+      // 本來有、突然變 0 筆：多半是學校網站改版，先留著舊的
+      if (v.length === 0 && prev?.[name]?.length) throw new Error('抓到 0 筆，可能是學校網站改版');
       status[name] = 'ok';
       return v;
     } catch (e) {
@@ -187,25 +211,34 @@ async function main() {
     status,
   };
 
-  // 內容沒變就不寫檔，避免每三小時都多一個 commit
-  const same = prev && JSON.stringify({ ...prev, updatedAt: undefined, status: undefined }) === JSON.stringify({ ...data, status: undefined });
-  const result = { updatedAt: same ? prev.updatedAt : new Date().toISOString(), ...data };
+  // 全部失敗就讓排程變紅色（GitHub 會寄信），資料維持上次的
+  if (Object.values(status).every((s) => s !== 'ok')) {
+    console.error('三個來源都抓不到', JSON.stringify(status));
+    process.exitCode = 1;
+    return;
+  }
+
+  // 內容沒變就不寫檔；只有點閱數變的話，三小時存一次就好
+  const body = (d, clicks) =>
+    JSON.stringify({ ...d, updatedAt: undefined, status: undefined, notices: clicks ? d.notices : d.notices.map((n) => ({ ...n, clicks: 0 })) });
+  const same = !!prev && body(prev, true) === body(data, true);
+  const recent = !!prev && Date.now() - Date.parse(prev.updatedAt) < CLICKS_MS;
+  const onlyClicks = !!prev && !same && body(prev, false) === body(data, false);
+  const skip = same || (onlyClicks && recent);
+  const result = { updatedAt: skip ? prev.updatedAt : new Date().toISOString(), ...data };
 
   console.log(
     `考程 ${result.exams.length} 筆、公告 ${result.notices.length} 筆、行事曆 ${result.events.length} 筆`,
-    same ? '（沒有變化）' : '（有更新）',
+    same ? '（沒有變化）' : skip ? '（只有點閱數變，晚點再存）' : '（有更新）',
     JSON.stringify(status),
   );
   if (DRY) {
     console.log(JSON.stringify(result, null, 2));
     return;
   }
-  if (same) return;
+  if (skip) return;
   await mkdir(dirname(OUT.pathname), { recursive: true });
   await writeFile(OUT, `${JSON.stringify(result, null, 2)}\n`);
-
-  // 三個來源全部失敗就讓排程顯示紅色，方便發現
-  if (Object.values(status).every((s) => s !== 'ok')) process.exitCode = 1;
 }
 
 main().catch((e) => {

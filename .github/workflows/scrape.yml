@@ -1,9 +1,11 @@
-# 每 3 小時自動抓一次學校公開資料，有變化才 commit
+# 白天每小時抓一次學校公開資料，有變化才 commit
+# （GitHub 的排程不保證準時，忙的時候會晚幾個小時才跑，所以排密一點）
 name: 抓學校公開資料
 
 on:
   schedule:
-    - cron: '17 */3 * * *'
+    # 台灣時間 06:23–23:23（UTC 22–15 點）
+    - cron: '23 22,23,0-15 * * *'
   workflow_dispatch:
 
 permissions:

@@ -3,10 +3,10 @@
 
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
-import { readFileSync, rmSync } from 'node:fs';
+import { readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 
-import { datesOf, deadlineOf, eventKindOf, gradesOf, kindOf, noticeGradesOf, parseExamTitle } from '../lib/parse.mjs';
+import { datesOf, deadlineOf, eventGradesOf, eventKindOf, gradesOf, kindOf, noticeGradesOf, parseExamTitle } from '../lib/parse.mjs';
 
 const fx = (name) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
@@ -72,20 +72,47 @@ assert.equal(eventKindOf('行憲紀念日'), 'holiday');
 assert.equal(eventKindOf('高三學生確認期末考成績截止'), 'deadline');
 assert.equal(eventKindOf('高三期末考成績輸入截止'), null);
 assert.equal(eventKindOf('高三期末考'), 'exam');
+assert.equal(eventKindOf('開學日'), 'event');
+assert.equal(eventKindOf('結業式'), 'event');
+assert.equal(eventKindOf('校慶補假'), 'holiday');
+assert.equal(eventKindOf('學測'), 'exam');
+assert.equal(eventKindOf('學測考場佈置'), 'event');
+assert.equal(eventKindOf('學測考場服務'), 'event');
+assert.equal(eventKindOf('高三學生確認第五學期補考前成績'), 'grade');
+assert.equal(eventKindOf('學期補考'), 'exam');
+assert.deepEqual(eventGradesOf('學測'), [3]);
+assert.deepEqual(eventGradesOf('學測考場佈置'), []);
+assert.deepEqual(eventGradesOf('高一二期末考'), [1, 2]);
 console.log('單元測試 OK');
 
 // ── 整套跑一次 ──
+/** 測試中可以切換：down 整個網站掛掉、empty 公告變 0 筆、clicks 點閱數加多少、flaky 第一次先失敗 */
+const mode = { down: false, empty: false, clicks: 0, flaky: false };
+const hits = { detail: 0 };
+const newsBody = (name) => {
+  if (mode.empty) return '[{}]';
+  if (!mode.clicks) return fx(name);
+  const arr = JSON.parse(fx(name));
+  return JSON.stringify(arr.map((x, i) => (i && x.clicks !== undefined ? { ...x, clicks: String(Number(x.clicks) + mode.clicks) } : x)));
+};
+
 const server = createServer((req, res) => {
   let body = '';
   req.on('data', (c) => (body += c));
   req.on('end', () => {
     const url = new URL(req.url, 'http://x');
+    if (mode.down || mode.flaky) {
+      mode.flaky = false;
+      res.statusCode = 502;
+      return res.end('bad gateway');
+    }
     if (url.pathname === '/ischool/widget/site_news/news_query_json.php') {
       const kw = new URLSearchParams(body).get('keyword');
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
-      return res.end(kw === '考程' ? fx('exams.json') : fx('news.json'));
+      return res.end(newsBody(kw === '考程' ? 'exams.json' : 'news.json'));
     }
     if (url.pathname === '/ischool/public/news_view/show.php') {
+      hits.detail++;
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       if (url.searchParams.get('nid') === '45872') return res.end(fx('detail-45872.html'));
       return res.end('<html><body><div id="content"><p>（測試：沒有內文）</p></div></div></body></html>');
@@ -113,6 +140,7 @@ const run = () =>
         LIKEKE_ICS: `http://127.0.0.1:${port}/calendar.ics`,
         LIKEKE_OUT: './test/out.json',
         LIKEKE_TODAY: '2026-12-17',
+        LIKEKE_RETRY_MS: '10',
       },
     });
     let log = '';
@@ -161,6 +189,47 @@ const second = await run();
 assert.equal(second.code, 0);
 assert.match(second.log, /沒有變化/);
 assert.equal(JSON.parse(readFileSync(out, 'utf8')).updatedAt, before);
+
+const read = () => JSON.parse(readFileSync(out, 'utf8'));
+const age = (h) => writeFileSync(out, `${JSON.stringify({ ...read(), updatedAt: new Date(Date.now() - h * 3600000).toISOString() }, null, 2)}\n`);
+
+// 考完的考程不用一直重抓內文
+hits.detail = 0;
+await run();
+const done = data.exams.filter((e) => e.dates.length && e.dates.at(-1) < '2026-12-17' && e.scheduleUrl).length;
+assert.ok(done > 0);
+assert.equal(hits.detail, data.exams.length - done, '只抓還沒考完的');
+
+// 只有點閱數變：三小時內不存，超過才存
+mode.clicks = 5;
+let r = await run();
+assert.match(r.log, /只有點閱數變/);
+assert.equal(read().updatedAt, before);
+age(4);
+r = await run();
+assert.match(r.log, /有更新/);
+assert.equal(read().notices.find((n) => n.id === '46134').clicks, 806);
+
+// 斷一下會自己重試
+mode.flaky = true;
+r = await run();
+assert.equal(r.code, 0);
+assert.doesNotMatch(r.log, /失敗，沿用/);
+
+// 公告突然變 0 筆：留著舊的
+mode.empty = true;
+r = await run();
+assert.match(r.log, /0 筆/);
+assert.equal(read().notices.length, 15);
+assert.equal(r.code, 0, '行事曆還是好的，不算全掛');
+mode.empty = false;
+
+// 整個網站掛掉：資料不動、這次執行要變紅色
+mode.down = true;
+const text = readFileSync(out, 'utf8');
+r = await run();
+assert.equal(r.code, 1);
+assert.equal(readFileSync(out, 'utf8'), text);
 
 server.close();
 console.log('整套測試 OK');
