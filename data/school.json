@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:59:14.475Z",
+  "updatedAt": "2026-12-23T07:17:52.265Z",
   "version": 1,
   "school": "國立中央大學附屬中壢高級中學",
   "exams": [
@@ -255,7 +255,7 @@
       "unit": "設備組",
       "category": "公告",
       "pinned": true,
-      "clicks": 178,
+      "clicks": 182,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -322,7 +322,7 @@
       "unit": "教學組",
       "category": "校外競賽",
       "pinned": true,
-      "clicks": 89,
+      "clicks": 91,
       "kind": "honor",
       "grades": [],
       "deadline": null,
@@ -348,7 +348,7 @@
       "unit": "輔導資料組",
       "category": "公告",
       "pinned": false,
-      "clicks": 9,
+      "clicks": 10,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -413,7 +413,7 @@
       "unit": "輔導資料組",
       "category": "研習營隊",
       "pinned": false,
-      "clicks": 6,
+      "clicks": 7,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -452,7 +452,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": true,
-      "clicks": 178,
+      "clicks": 179,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -465,7 +465,7 @@
       "unit": "活動組",
       "category": "公告",
       "pinned": true,
-      "clicks": 309,
+      "clicks": 313,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -545,7 +545,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 1079,
+      "clicks": 1089,
       "kind": "exam",
       "grades": [
         3
@@ -560,7 +560,7 @@
       "unit": "生輔組",
       "category": "公告",
       "pinned": true,
-      "clicks": 932,
+      "clicks": 940,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -573,7 +573,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": true,
-      "clicks": 533,
+      "clicks": 534,
       "kind": "deadline",
       "grades": [
         1
@@ -601,7 +601,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 367,
+      "clicks": 368,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -737,7 +737,7 @@
       "unit": "教學組",
       "category": "校外競賽",
       "pinned": true,
-      "clicks": 321,
+      "clicks": 322,
       "kind": "honor",
       "grades": [],
       "deadline": null,
@@ -804,7 +804,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": false,
-      "clicks": 788,
+      "clicks": 789,
       "kind": "grade",
       "grades": [
         1,
@@ -847,7 +847,7 @@
       "unit": "生輔組",
       "category": "公告",
       "pinned": false,
-      "clicks": 415,
+      "clicks": 417,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -886,7 +886,7 @@
       "unit": "輔導資料組",
       "category": "公告",
       "pinned": false,
-      "clicks": 277,
+      "clicks": 278,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -979,7 +979,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 298,
+      "clicks": 299,
       "kind": "event",
       "grades": [
         1
@@ -1342,7 +1342,7 @@
       "unit": "設備組",
       "category": "公告",
       "pinned": true,
-      "clicks": 425,
+      "clicks": 426,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -1634,7 +1634,7 @@
       "unit": "教學組",
       "category": "公告",
       "pinned": true,
-      "clicks": 1185,
+      "clicks": 1188,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -1935,7 +1935,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": false,
-      "clicks": 386,
+      "clicks": 387,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -2479,7 +2479,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 590,
+      "clicks": 591,
       "kind": "event",
       "grades": [
         2
@@ -2533,7 +2533,7 @@
       "unit": "輔導資料組",
       "category": "公告",
       "pinned": true,
-      "clicks": 323,
+      "clicks": 324,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -2595,6 +2595,60 @@
     }
   ],
   "events": [
+    {
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "title": "音樂班高三術科模擬考",
+      "kind": "exam",
+      "grades": [
+        3
+      ]
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "高一二社團活動",
+      "kind": "event",
+      "grades": [
+        1,
+        2
+      ]
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "高三綜合活動(健康講座、集會)(松風館)",
+      "kind": "event",
+      "grades": [
+        3
+      ]
+    },
+    {
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "title": "歲末晚會",
+      "kind": "event",
+      "grades": []
+    },
+    {
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "title": "高一二班級活動",
+      "kind": "event",
+      "grades": [
+        1,
+        2
+      ]
+    },
+    {
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "title": "高三綜合活動",
+      "kind": "event",
+      "grades": [
+        3
+      ]
+    },
     {
       "start": "2026-12-24",
       "end": "2026-12-24",
@@ -2701,7 +2755,7 @@
       "start": "2027-01-14",
       "end": "2027-01-14",
       "title": "高三學生確認第五學期補考前成績",
-      "kind": "exam",
+      "kind": "grade",
       "grades": [
         3
       ]
@@ -2736,21 +2790,23 @@
       "start": "2027-01-21",
       "end": "2027-01-21",
       "title": "學測考場佈置",
-      "kind": "exam",
-      "grades": []
-    },
-    {
-      "start": "2027-01-22",
-      "end": "2027-01-24",
-      "title": "學測",
       "kind": "event",
       "grades": []
     },
     {
       "start": "2027-01-22",
       "end": "2027-01-24",
-      "title": "學測考場服務",
+      "title": "學測",
       "kind": "exam",
+      "grades": [
+        3
+      ]
+    },
+    {
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "title": "學測考場服務",
+      "kind": "event",
       "grades": []
     },
     {
@@ -2774,7 +2830,7 @@
       "start": "2027-02-11",
       "end": "2027-02-11",
       "title": "開學日",
-      "kind": "holiday",
+      "kind": "event",
       "grades": []
     }
   ],
