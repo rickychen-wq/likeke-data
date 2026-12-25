@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:39:50.569Z",
+  "updatedAt": "2026-12-25T10:49:34.921Z",
   "version": 1,
   "school": "國立中央大學附屬中壢高級中學",
   "exams": [
@@ -214,7 +214,7 @@
       "unit": "輔導資料組",
       "category": "升學資訊",
       "pinned": false,
-      "clicks": 7,
+      "clicks": 9,
       "kind": "info",
       "grades": [
         3
@@ -270,7 +270,7 @@
       "unit": "設備組",
       "category": "公告",
       "pinned": true,
-      "clicks": 264,
+      "clicks": 268,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -337,7 +337,7 @@
       "unit": "教學組",
       "category": "校外競賽",
       "pinned": true,
-      "clicks": 110,
+      "clicks": 114,
       "kind": "honor",
       "grades": [],
       "deadline": null,
@@ -350,7 +350,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": false,
-      "clicks": 140,
+      "clicks": 145,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -467,7 +467,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": true,
-      "clicks": 224,
+      "clicks": 229,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -480,7 +480,7 @@
       "unit": "活動組",
       "category": "公告",
       "pinned": true,
-      "clicks": 377,
+      "clicks": 390,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -560,7 +560,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 1364,
+      "clicks": 1421,
       "kind": "exam",
       "grades": [
         3
@@ -575,7 +575,7 @@
       "unit": "生輔組",
       "category": "公告",
       "pinned": true,
-      "clicks": 1013,
+      "clicks": 1020,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -588,7 +588,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": true,
-      "clicks": 568,
+      "clicks": 573,
       "kind": "deadline",
       "grades": [
         1
@@ -616,7 +616,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 407,
+      "clicks": 410,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -642,7 +642,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 380,
+      "clicks": 381,
       "kind": "event",
       "grades": [
         2
@@ -735,7 +735,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": false,
-      "clicks": 995,
+      "clicks": 997,
       "kind": "grade",
       "grades": [
         1,
@@ -819,7 +819,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": false,
-      "clicks": 801,
+      "clicks": 803,
       "kind": "grade",
       "grades": [
         1,
@@ -862,7 +862,7 @@
       "unit": "生輔組",
       "category": "公告",
       "pinned": false,
-      "clicks": 430,
+      "clicks": 432,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -1102,7 +1102,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 946,
+      "clicks": 948,
       "kind": "event",
       "grades": [
         1
@@ -1117,7 +1117,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 923,
+      "clicks": 925,
       "kind": "event",
       "grades": [
         2
@@ -1275,7 +1275,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": false,
-      "clicks": 9201,
+      "clicks": 9204,
       "kind": "exam",
       "grades": [
         1,
@@ -1357,7 +1357,7 @@
       "unit": "設備組",
       "category": "公告",
       "pinned": true,
-      "clicks": 436,
+      "clicks": 437,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -1950,7 +1950,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": false,
-      "clicks": 392,
+      "clicks": 393,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -2414,7 +2414,7 @@
       "unit": "生輔組",
       "category": "公告",
       "pinned": false,
-      "clicks": 85,
+      "clicks": 86,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -2561,7 +2561,7 @@
       "unit": "輔導資料組",
       "category": "升學資訊",
       "pinned": true,
-      "clicks": 1369,
+      "clicks": 1371,
       "kind": "info",
       "grades": [
         3
