@@ -1,8 +1,37 @@
 {
-  "updatedAt": "2026-12-29T20:52:22.211Z",
+  "updatedAt": "2026-12-30T02:49:16.670Z",
   "version": 1,
   "school": "國立中央大學附屬中壢高級中學",
   "exams": [
+    {
+      "id": "46243",
+      "title": "【116.1.18-20高一二期末考】本校115學年度第1學期高一二期末考考程表",
+      "name": "期末考",
+      "grades": [
+        1,
+        2
+      ],
+      "dates": [
+        "2027-01-18",
+        "2027-01-19",
+        "2027-01-20"
+      ],
+      "semester": {
+        "schoolYear": 115,
+        "term": 1
+      },
+      "postedAt": "2026-12-30 09:28:36",
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46243",
+      "scheduleUrl": "https://www.clhs.tyc.edu.tw/ischool/news/attached/46243/115-1%E9%AB%98%E4%B8%80%E4%BA%8C%E6%9C%9F%E6%9C%AB%E8%80%83%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A8-115.12.30_1.pdf",
+      "rangeUrl": null,
+      "attachments": [
+        {
+          "name": "115-1高一二期末考考試日程表-115.12.30_1.pdf",
+          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/46243/115-1%E9%AB%98%E4%B8%80%E4%BA%8C%E6%9C%9F%E6%9C%AB%E8%80%83%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A8-115.12.30_1.pdf"
+        }
+      ],
+      "notes": []
+    },
     {
       "id": "46106",
       "title": "【115.12.28-29高三期末考】本校115學年度第1學期高三期末考考試範圍暨考程表",
@@ -175,38 +204,51 @@
         }
       ],
       "notes": []
+    }
+  ],
+  "notices": [
+    {
+      "id": "46245",
+      "date": "2026-12-30",
+      "title": "轉知國防部民國116年全民國防教育「寒假戰鬥營」。",
+      "unit": "生輔組",
+      "category": "公告",
+      "pinned": false,
+      "clicks": 1,
+      "kind": "event",
+      "grades": [],
+      "deadline": null,
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46245"
     },
     {
-      "id": "43944",
-      "title": "【115.5.12-14高一二第二次期中考】本校114學年度第2學期高一二第二次期中考考試範圍暨考程表",
-      "name": "第二次期中考",
+      "id": "46244",
+      "date": "2026-12-30",
+      "title": "轉知國防部民國116年全民國防教育「寒假戰鬥營」。",
+      "unit": "生輔組",
+      "category": "公告",
+      "pinned": false,
+      "clicks": 1,
+      "kind": "event",
+      "grades": [],
+      "deadline": null,
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46244"
+    },
+    {
+      "id": "46243",
+      "date": "2026-12-30",
+      "title": "【116.1.18-20高一二期末考】本校115學年度第1學期高一二期末考考程表",
+      "unit": "實驗研究組",
+      "category": "公告",
+      "pinned": true,
+      "clicks": 28,
+      "kind": "exam",
       "grades": [
         1,
         2
       ],
-      "dates": [
-        "2026-05-12",
-        "2026-05-13",
-        "2026-05-14"
-      ],
-      "semester": {
-        "schoolYear": 114,
-        "term": 2
-      },
-      "postedAt": "2026-04-24 15:33:40",
-      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=43944",
-      "scheduleUrl": "https://www.clhs.tyc.edu.tw/ischool/news/attached/43944/114-2%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E9%AB%98%E4%B8%80%E4%BA%8C%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A80416.pdf",
-      "rangeUrl": "https://docs.google.com/spreadsheets/d/14MaGbx7wXbjEqhO87a9U1jAViD7knnIIA9m7z-VOzT0/edit",
-      "attachments": [
-        {
-          "name": "114-2第二次期中考高一二考試日程表0416.pdf",
-          "url": "https://www.clhs.tyc.edu.tw/ischool/news/attached/43944/114-2%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E9%AB%98%E4%B8%80%E4%BA%8C%E8%80%83%E8%A9%A6%E6%97%A5%E7%A8%8B%E8%A1%A80416.pdf"
-        }
-      ],
-      "notes": []
-    }
-  ],
-  "notices": [
+      "deadline": null,
+      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=46243"
+    },
     {
       "id": "46242",
       "date": "2026-12-29",
@@ -214,7 +256,7 @@
       "unit": "訓育組",
       "category": "公告",
       "pinned": true,
-      "clicks": 128,
+      "clicks": 174,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -227,7 +269,7 @@
       "unit": "活動組",
       "category": "公告",
       "pinned": true,
-      "clicks": 145,
+      "clicks": 170,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -240,7 +282,7 @@
       "unit": "活動組",
       "category": "公告",
       "pinned": true,
-      "clicks": 91,
+      "clicks": 105,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -253,7 +295,7 @@
       "unit": "活動組",
       "category": "公告",
       "pinned": false,
-      "clicks": 18,
+      "clicks": 21,
       "kind": "deadline",
       "grades": [],
       "deadline": "2027-01-03",
@@ -266,7 +308,7 @@
       "unit": "特教組",
       "category": "公告",
       "pinned": false,
-      "clicks": 10,
+      "clicks": 11,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -363,7 +405,7 @@
       "unit": "設備組",
       "category": "公告",
       "pinned": true,
-      "clicks": 468,
+      "clicks": 477,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -443,7 +485,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": false,
-      "clicks": 186,
+      "clicks": 188,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -534,7 +576,7 @@
       "unit": "活動組",
       "category": "公告",
       "pinned": false,
-      "clicks": 2,
+      "clicks": 3,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -560,7 +602,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": false,
-      "clicks": 299,
+      "clicks": 300,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -573,7 +615,7 @@
       "unit": "活動組",
       "category": "公告",
       "pinned": true,
-      "clicks": 540,
+      "clicks": 547,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -653,7 +695,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": false,
-      "clicks": 3019,
+      "clicks": 3033,
       "kind": "exam",
       "grades": [
         3
@@ -668,7 +710,7 @@
       "unit": "生輔組",
       "category": "公告",
       "pinned": false,
-      "clicks": 1079,
+      "clicks": 1083,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -681,7 +723,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": false,
-      "clicks": 599,
+      "clicks": 601,
       "kind": "deadline",
       "grades": [
         1
@@ -696,7 +738,7 @@
       "unit": "設備組",
       "category": "公告",
       "pinned": false,
-      "clicks": 23,
+      "clicks": 24,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -709,7 +751,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 508,
+      "clicks": 515,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -735,7 +777,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 393,
+      "clicks": 395,
       "kind": "event",
       "grades": [
         2
@@ -776,7 +818,7 @@
       "unit": "教學組",
       "category": "獎助學金",
       "pinned": true,
-      "clicks": 314,
+      "clicks": 315,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -789,7 +831,7 @@
       "unit": "活動組",
       "category": "公告",
       "pinned": false,
-      "clicks": 22,
+      "clicks": 23,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -802,7 +844,7 @@
       "unit": "教學組",
       "category": "校外競賽",
       "pinned": true,
-      "clicks": 212,
+      "clicks": 213,
       "kind": "honor",
       "grades": [],
       "deadline": null,
@@ -845,7 +887,7 @@
       "unit": "教學組",
       "category": "校外競賽",
       "pinned": true,
-      "clicks": 359,
+      "clicks": 361,
       "kind": "honor",
       "grades": [],
       "deadline": null,
@@ -858,7 +900,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": false,
-      "clicks": 122,
+      "clicks": 123,
       "kind": "deadline",
       "grades": [
         1
@@ -873,7 +915,7 @@
       "unit": "特教組",
       "category": "公告",
       "pinned": false,
-      "clicks": 228,
+      "clicks": 230,
       "kind": "honor",
       "grades": [],
       "deadline": null,
@@ -899,7 +941,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": false,
-      "clicks": 305,
+      "clicks": 306,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -912,7 +954,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": false,
-      "clicks": 820,
+      "clicks": 821,
       "kind": "grade",
       "grades": [
         1,
@@ -1048,7 +1090,7 @@
       "unit": "設備組",
       "category": "公告",
       "pinned": false,
-      "clicks": 54,
+      "clicks": 55,
       "kind": "deadline",
       "grades": [],
       "deadline": null,
@@ -1074,7 +1116,7 @@
       "unit": "特教組",
       "category": "公告",
       "pinned": true,
-      "clicks": 306,
+      "clicks": 309,
       "kind": "deadline",
       "grades": [],
       "deadline": "2027-01-06",
@@ -1087,7 +1129,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 311,
+      "clicks": 312,
       "kind": "event",
       "grades": [
         1
@@ -1143,7 +1185,7 @@
       "unit": "註冊組",
       "category": "公告",
       "pinned": true,
-      "clicks": 285,
+      "clicks": 286,
       "kind": "deadline",
       "grades": [],
       "deadline": "2026-12-31",
@@ -1195,7 +1237,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 959,
+      "clicks": 960,
       "kind": "event",
       "grades": [
         1
@@ -1210,7 +1252,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 940,
+      "clicks": 942,
       "kind": "event",
       "grades": [
         2
@@ -1368,7 +1410,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": false,
-      "clicks": 9249,
+      "clicks": 9252,
       "kind": "exam",
       "grades": [
         1,
@@ -1437,7 +1479,7 @@
       "unit": "教學組",
       "category": "校內競賽",
       "pinned": false,
-      "clicks": 1218,
+      "clicks": 1219,
       "kind": "honor",
       "grades": [],
       "deadline": null,
@@ -1450,7 +1492,7 @@
       "unit": "設備組",
       "category": "公告",
       "pinned": true,
-      "clicks": 459,
+      "clicks": 461,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -1742,7 +1784,7 @@
       "unit": "教學組",
       "category": "公告",
       "pinned": true,
-      "clicks": 1228,
+      "clicks": 1229,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -1848,7 +1890,7 @@
       "unit": "教學組",
       "category": "校內競賽",
       "pinned": false,
-      "clicks": 636,
+      "clicks": 637,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -2043,7 +2085,7 @@
       "unit": "讀者服務組",
       "category": "公告",
       "pinned": false,
-      "clicks": 407,
+      "clicks": 408,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -2188,7 +2230,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 467,
+      "clicks": 468,
       "kind": "event",
       "grades": [],
       "deadline": null,
@@ -2359,7 +2401,7 @@
       "unit": "體育組",
       "category": "公告",
       "pinned": false,
-      "clicks": 680,
+      "clicks": 681,
       "kind": "event",
       "grades": [
         1,
@@ -2488,39 +2530,13 @@
       "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45794"
     },
     {
-      "id": "45777",
-      "date": "2026-11-02",
-      "title": "【轉知】國家圖書館-115年台灣閱讀節",
-      "unit": "讀者服務組",
-      "category": "公告",
-      "pinned": false,
-      "clicks": 6,
-      "kind": "info",
-      "grades": [],
-      "deadline": null,
-      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45777"
-    },
-    {
-      "id": "45776",
-      "date": "2026-11-02",
-      "title": "教育部辦理「第六屆防災青年國際領袖培訓營」案，詳如說明，請鼓勵學生踴躍報名參加事宜。",
-      "unit": "生輔組",
-      "category": "公告",
-      "pinned": false,
-      "clicks": 90,
-      "kind": "deadline",
-      "grades": [],
-      "deadline": null,
-      "url": "https://www.clhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=45776"
-    },
-    {
       "id": "45698",
       "date": "2026-10-20",
       "title": "115-1各大學校系舉辦之校園開放日Open House Day，歡迎同學們踴躍參加。(持續更新中)",
       "unit": "輔導資料組",
       "category": "公告",
       "pinned": true,
-      "clicks": 349,
+      "clicks": 350,
       "kind": "info",
       "grades": [],
       "deadline": null,
@@ -2546,7 +2562,7 @@
       "unit": "輔導資料組",
       "category": "升學資訊",
       "pinned": true,
-      "clicks": 1399,
+      "clicks": 1401,
       "kind": "info",
       "grades": [
         3
@@ -2561,7 +2577,7 @@
       "unit": "實驗研究組",
       "category": "公告",
       "pinned": true,
-      "clicks": 904,
+      "clicks": 905,
       "kind": "exam",
       "grades": [],
       "deadline": null,
@@ -2574,7 +2590,7 @@
       "unit": "資訊媒體組",
       "category": "公告",
       "pinned": true,
-      "clicks": 938,
+      "clicks": 939,
       "kind": "info",
       "grades": [],
       "deadline": null,
